@@ -1,6 +1,7 @@
 _**Muhammad Imam Akbar / TEKWEB -B / PRAKTIKUM : TEKWEB F**_
 
-A. Sekilas Ulasan Mengenai NodeJs
+## _**A. Sekilas Ulasan Mengenai NodeJs**_
+
 
 -Node.js adalah platform perangkat lunak pada sisi peladen dan aplikasi jaringan. Ditulis dengan bahasa JavaScript dan dijalankan pada Windows, Mac OS X, dan Linux tanpa perubahan kode program.
 -Node.js pertama kali dibuat pada tahun 2009 oleh Ryan Dahl. Dengan diciptakannya, maka JavaScript bukan saja bisa digunakan di sisi client, tetapi juga bisa dipergunakan di sisi server sehingga berada satu kelas dengan ASP, PHB serta Ruby.
@@ -10,6 +11,8 @@ Node.js sangat diandalkan terutama untuk membuat aplikasi real-time
 Node.js adalah project open source, sehingga siapapun dapat melihat struktur kode dan juga dapat berkontribusi untuk pengembangannya
 
 _**## B. Ekosistem Sistem Operasi Pada Windows 7 Saya**_
+
+
 RAM 2 GB, Windows 7 Ultimate , 32 BIT
 ![22](https://user-images.githubusercontent.com/62318068/76925269-6fd4df80-690b-11ea-873f-1f9c7ad8a50b.png)
 
