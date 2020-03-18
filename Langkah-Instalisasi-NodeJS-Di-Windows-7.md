@@ -10,14 +10,9 @@ _**Muhammad Imam Akbar / TEKWEB -B / PRAKTIKUM : TEKWEB F**_
 -Kelebihan Memakai Node.js
 Node.js mampu menangani ribuan koneksi bersamaan dengan penggunaan resource minimum untuk setiap prosesnya
 Node.js sangat diandalkan terutama untuk membuat aplikasi real-time
-Node.js adalah project open source, sehingga siapapun dapat melihat struktur kode dan juga dapat berkontribusi untuk pengembangannya
+Node.js adalah project open source, sehingga siapapun dapat melihat struktur kode dan juga dapat berkontribusi untuk pengembangannya.
 
-
-**_## _**## B. Ekosistem Sistem Operasi Pada Windows 7 Saya**__**
-
-
-
-
+## _****B. Ekosistem Sistem Operasi Pada Windows 7 Saya****_
 
 
 RAM 2 GB, Windows 7 Ultimate , 32 BIT
@@ -42,13 +37,13 @@ _**C.Langkah-Langkah Instalisasi NodeJS Pada Windows Yang Saya Gunakan ( Windows
 ![6](https://user-images.githubusercontent.com/62318068/76924731-dbb64880-6909-11ea-82d4-36f4c231eaf3.png)
 11 Lalu File Siap Di Install Kemudian Click Install
 ![7](https://user-images.githubusercontent.com/62318068/76924771-fa1c4400-6909-11ea-9eda-cab13be121a2.png)
-12 Lalu NodeJs Sedang Di Install Kemdian Tunggu
+12 Lalu NodeJs Sedang Di Install Kemudian Tunggu
 ![9](https://user-images.githubusercontent.com/62318068/76924809-1b7d3000-690a-11ea-8ded-0571876e0a72.png)
 13 Lalu Finish File Telah Di Install
 ![10](https://user-images.githubusercontent.com/62318068/76924879-51baaf80-690a-11ea-9a02-2397dc5bc1a8.png)
 14 Untuk Mengecheck file aplikasi telah benar di install Buka CMD 
 ![11](https://user-images.githubusercontent.com/62318068/76924950-82024e00-690a-11ea-9e71-d489c8a8ce21.png)
-15 Lalu Tulis di cmd node -v
-                      npm -v
-  Akan Muncul Versi Dan NodeJS Siap Digunakan
+15 _**## Lalu Tulis di cmd node -v**_
+_**##                       npm -v**_
+_**##   Akan Muncul Versi Dan NodeJS Siap Digunakan**_
 ![12](https://user-images.githubusercontent.com/62318068/76925039-bb3abe00-690a-11ea-81a3-91192f1763c9.png)
