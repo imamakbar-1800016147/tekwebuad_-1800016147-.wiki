@@ -22,6 +22,7 @@ Node.js adalah project open source, sehingga siapapun dapat melihat struktur kod
 
 RAM 2 GB, Windows 7 Ultimate , 32 BIT
 ![22](https://user-images.githubusercontent.com/62318068/76925269-6fd4df80-690b-11ea-873f-1f9c7ad8a50b.png)
+![Device Manager](https://user-images.githubusercontent.com/62318068/76955326-8cd9d480-6944-11ea-8a1d-4f52273cc03a.png)
 
 _**C.Langkah-Langkah Instalisasi NodeJS Pada Windows Yang Saya Gunakan ( Windows 7 )**_
 1. Download Node JS Di Website nodejs.org
