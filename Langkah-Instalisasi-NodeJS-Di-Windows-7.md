@@ -43,7 +43,7 @@ _**C.Langkah-Langkah Instalisasi NodeJS Pada Windows Yang Saya Gunakan ( Windows
 ![10](https://user-images.githubusercontent.com/62318068/76924879-51baaf80-690a-11ea-9a02-2397dc5bc1a8.png)
 14 Untuk Mengecheck file aplikasi telah benar di install Buka CMD 
 ![11](https://user-images.githubusercontent.com/62318068/76924950-82024e00-690a-11ea-9e71-d489c8a8ce21.png)
-15 _**## Lalu Tulis di cmd node -v**_
-_**##                       npm -v**_
-_**##   Akan Muncul Versi Dan NodeJS Siap Digunakan**_
+15 Lalu Tulis di cmd node -v
+                      npm -v
+Akan Muncul Versi Dan NodeJS Siap Digunakan**_
 ![12](https://user-images.githubusercontent.com/62318068/76925039-bb3abe00-690a-11ea-81a3-91192f1763c9.png)
