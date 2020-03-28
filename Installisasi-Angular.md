@@ -8,5 +8,5 @@ LANGKAH LANGKAH INSTAL ANGULAR
 ![1A](https://user-images.githubusercontent.com/62318068/77815656-42e4b180-70ef-11ea-852b-0bfcea35bed8.png)
 4. Ketika sudah selesai ketika ng -v
 ![2A](https://user-images.githubusercontent.com/62318068/77815659-4710cf00-70ef-11ea-8dde-3321ac840cc8.png)
-5. Kemudian Check Version Angular Sudah Terinstall Atau Belum
+5. Kemudian Check Version Angular Sudah Terinstall Atau Belum ketik ng --version
 ![3A](https://user-images.githubusercontent.com/62318068/77815660-48da9280-70ef-11ea-9cee-f435e698303a.png)
